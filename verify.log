@@ -1,0 +1,16 @@
+N=12 F(A,B)=46 claimed U(N)=46
+  drop last of A: 37; drop last of B: 40
+N=13 F(A,B)=56 claimed U(N)=56
+  drop last of A: 46; drop last of B: 49
+N=14 F(A,B)=61 claimed U(N)=61
+  drop last of A: 56; drop last of B: 56
+N=15 F(A,B)=66 claimed U(N)=66
+  drop last of A: 58; drop last of B: 65
+N=16 F(A,B)=75 claimed U(N)=75
+  drop last of A: 74; drop last of B: 70
+N=17 F(A,B)=88 claimed U(N)=88
+  drop last of A: 81; drop last of B: 86
+N=18 F(A,B)=93 claimed U(N)=93
+  drop last of A: 87; drop last of B: 87
+mutation control: U+1 claim rejected as required
+ALL CHECKS PASSED

@@ -1,0 +1,8 @@
+N=13 success=True status=0 U=56.000000000000426 time=11.4s vars=364 cons=749 msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+ A= [1, 7, 8, 9, 10, 11, 13] B= [1, 2, 3, 4, 5, 6, 7, 8, 9, 12]
+N=14 success=True status=0 U=61.00000000000003 time=15.7s vars=420 cons=865 msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+ A= [1, 7, 8, 9, 10, 11, 13] B= [1, 2, 3, 4, 5, 6, 7, 8, 12, 13, 14]
+N=15 success=True status=0 U=66.00000000000024 time=51.2s vars=480 cons=990 msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+ A= [1, 8, 9, 11, 13, 14, 15] B= [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13]
+N=16 success=True status=0 U=75.00000000000031 time=50.9s vars=544 cons=1122 msg=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+ A= [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 15, 16] B= [1, 7, 9, 10, 11, 13, 16]
